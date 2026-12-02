@@ -8,6 +8,8 @@ const INSTRUMENT_GENERATORS = {
     fsem: new FsemGenerator(),
     sfq: new SfqGenerator(),
     amiq: new AmiqGenerator(),
+    eb200: new Eb200Generator(),
+    dvg: new DvgGenerator(),
 };
 
 function generate() {

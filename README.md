@@ -15,6 +15,8 @@ Supported Instruments:
 - FSEM series
 - SFIQ series
 - AMIQ series
+- EB200 miniport receiver (tested successfully)
+- DVG MPEG2 generator (tested successfully)
 
 This work was made possible thanks to the contributions and reverse engineering efforts shared by online forums, particularly the EEVBlog community.
 
@@ -63,3 +65,4 @@ This code was ported and adapted from the original R&S SMx license generation sc
 - Original source code for the FSP series at: [FSP.c](./references/FSP%20series/FSP%20Keygen.sln) by [eliocor](https://www.eevblog.com/forum/profile/?u=3095)
 - Generator for the CMU series was reverse engineered by decompiling the `baseV5.22` firmware. See the [CMU200](./references/CMU200/) folder for details.
 - FSIQ3, FSQ8 and FSEM option catalogs were cross-checked against [rdelien/fsxx_keygen](https://github.com/rdelien/fsxx_keygen) and the [R&S Keygen](https://rohde.nonexistent.ca/) WASM app, in addition to the original FSP source above.
+- EB200 keys were reverse engineered from the `EB200P1P.elf` receiver firmware, DVG option codes from `DVG.EXE` V3.30, both by [Astralix](https://github.com/Astralix). See the [EB200](./references/EB200/) and [DVG](./references/DVG/) folders for details.
